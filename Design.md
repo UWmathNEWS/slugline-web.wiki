@@ -1,0 +1,1 @@
+See the mockup here: https://www.figma.com/file/B36nUhGrIhgE1cE0mcZPCO/Slugline?node-id=0%3A1
